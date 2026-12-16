@@ -6,30 +6,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "01:34",
-          "height": 7.291,
-          "coef": 57
+          "time": "02:16",
+          "height": 7.175,
+          "coef": 52
         },
         {
           "type": "PM",
-          "time": "13:48",
-          "height": 7.369,
-          "coef": 54
+          "time": "14:33",
+          "height": 7.21,
+          "coef": 49
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "08:29",
-          "height": 2.896
+          "time": "09:09",
+          "height": 3.073
         },
         {
           "type": "BM",
-          "time": "20:50",
-          "height": 2.682
+          "time": "21:34",
+          "height": 2.872
         }
       ],
-      "coef": 57
+      "coef": 52
     }
   },
   "dieppe": {
@@ -39,30 +39,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "02:52",
-          "height": 7.965,
-          "coef": 54
+          "time": "03:33",
+          "height": 7.791,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "15:07",
-          "height": 7.946,
-          "coef": 52
+          "time": "15:52",
+          "height": 7.737,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "09:34",
-          "height": 2.629
+          "time": "10:17",
+          "height": 2.828
         },
         {
           "type": "BM",
-          "time": "21:55",
-          "height": 2.493
+          "time": "22:41",
+          "height": 2.706
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "ouistreham": {
@@ -72,30 +72,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "01:26",
-          "height": 6.929,
-          "coef": 57
+          "time": "02:07",
+          "height": 6.814,
+          "coef": 52
         },
         {
           "type": "PM",
-          "time": "13:39",
-          "height": 7.008,
-          "coef": 54
+          "time": "14:24",
+          "height": 6.851,
+          "coef": 49
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "08:18",
-          "height": 2.656
+          "time": "08:58",
+          "height": 2.832
         },
         {
           "type": "BM",
-          "time": "20:39",
-          "height": 2.441
+          "time": "21:24",
+          "height": 2.632
         }
       ],
-      "coef": 57
+      "coef": 52
     }
   },
   "port-en-bessin": {
@@ -105,30 +105,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "01:16",
-          "height": 6.301,
-          "coef": 57
+          "time": "01:57",
+          "height": 6.184,
+          "coef": 52
         },
         {
           "type": "PM",
-          "time": "13:28",
-          "height": 6.38,
-          "coef": 54
+          "time": "14:13",
+          "height": 6.226,
+          "coef": 49
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "07:59",
-          "height": 2.333
+          "time": "08:42",
+          "height": 2.499
         },
         {
           "type": "BM",
-          "time": "20:22",
-          "height": 2.113
+          "time": "21:08",
+          "height": 2.292
         }
       ],
-      "coef": 57
+      "coef": 52
     }
   },
   "cherbourg": {
@@ -138,30 +138,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "00:00",
-          "height": 5.471,
-          "coef": 57
+          "time": "00:40",
+          "height": 5.324,
+          "coef": 52
         },
         {
           "type": "PM",
-          "time": "12:09",
-          "height": 5.6,
-          "coef": 54
+          "time": "12:52",
+          "height": 5.433,
+          "coef": 49
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "06:36",
-          "height": 2.542
+          "time": "07:18",
+          "height": 2.701
         },
         {
           "type": "BM",
-          "time": "19:03",
-          "height": 2.339
+          "time": "19:48",
+          "height": 2.491
         }
       ],
-      "coef": 57
+      "coef": 52
     }
   },
   "carteret": {
@@ -171,30 +171,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:50",
-          "height": 9.075,
-          "coef": 54
+          "time": "11:31",
+          "height": 8.779,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "23:13",
-          "height": 8.649,
-          "coef": 52
+          "time": "23:58",
+          "height": 8.389,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "05:10",
-          "height": 3.504
+          "time": "05:49",
+          "height": 3.795
         },
         {
           "type": "BM",
-          "time": "17:36",
-          "height": 3.389
+          "time": "18:18",
+          "height": 3.666
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "granville": {
@@ -204,30 +204,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:31",
-          "height": 10.584,
-          "coef": 54
+          "time": "11:12",
+          "height": 10.255,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:54",
-          "height": 10.124,
-          "coef": 52
+          "time": "23:38",
+          "height": 9.828,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:56",
-          "height": 4.102
+          "time": "05:34",
+          "height": 4.438
         },
         {
           "type": "BM",
-          "time": "17:21",
-          "height": 4.001
+          "time": "18:03",
+          "height": 4.321
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "saint-malo": {
@@ -237,30 +237,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:24",
-          "height": 10.221,
-          "coef": 54
+          "time": "11:04",
+          "height": 9.91,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:47",
-          "height": 9.773,
-          "coef": 52
+          "time": "23:31",
+          "height": 9.497,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:43",
-          "height": 4.064
+          "time": "05:21",
+          "height": 4.327
         },
         {
           "type": "BM",
-          "time": "17:08",
-          "height": 3.949
+          "time": "17:49",
+          "height": 4.2
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "cancale": {
@@ -270,30 +270,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:41",
-          "height": 11.356,
-          "coef": 54
+          "time": "11:25",
+          "height": 11.233,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "23:04",
-          "height": 11.06,
-          "coef": 52
+          "time": "23:51",
+          "height": 10.923,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "03:52",
-          "height": 5.638
+          "time": "04:39",
+          "height": 5.825
         },
         {
           "type": "BM",
-          "time": "16:22",
-          "height": 5.667
+          "time": "17:13",
+          "height": 5.857
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "erquy": {
@@ -303,30 +303,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:21",
-          "height": 9.301,
-          "coef": 54
+          "time": "11:01",
+          "height": 8.998,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:44",
-          "height": 8.868,
-          "coef": 52
+          "time": "23:28",
+          "height": 8.604,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:33",
-          "height": 3.524
+          "time": "05:12",
+          "height": 3.83
         },
         {
           "type": "BM",
-          "time": "16:58",
-          "height": 3.43
+          "time": "17:42",
+          "height": 3.722
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "saint-cast": {
@@ -336,30 +336,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:24",
-          "height": 10.111,
-          "coef": 54
+          "time": "11:04",
+          "height": 9.791,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:47",
-          "height": 9.66,
-          "coef": 52
+          "time": "23:31",
+          "height": 9.376,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:44",
-          "height": 3.861
+          "time": "05:23",
+          "height": 4.189
         },
         {
           "type": "BM",
-          "time": "17:09",
-          "height": 3.763
+          "time": "17:52",
+          "height": 4.075
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "paimpol": {
@@ -369,30 +369,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:13",
-          "height": 8.678,
-          "coef": 54
+          "time": "10:52",
+          "height": 8.383,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:37",
-          "height": 8.259,
-          "coef": 52
+          "time": "23:21",
+          "height": 8.007,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:13",
-          "height": 3.256
+          "time": "04:52",
+          "height": 3.531
         },
         {
           "type": "BM",
-          "time": "16:39",
-          "height": 3.159
+          "time": "17:22",
+          "height": 3.423
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "perros-guirec": {
@@ -402,30 +402,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "09:43",
-          "height": 7.823,
-          "coef": 54
+          "time": "10:22",
+          "height": 7.576,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:07",
-          "height": 7.435,
-          "coef": 52
+          "time": "22:52",
+          "height": 7.229,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "03:47",
-          "height": 2.988
+          "time": "04:27",
+          "height": 3.236
         },
         {
           "type": "BM",
-          "time": "16:13",
-          "height": 2.905
+          "time": "16:57",
+          "height": 3.143
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "roscoff": {
@@ -435,30 +435,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "09:19",
-          "height": 7.708,
-          "coef": 54
+          "time": "10:01",
+          "height": 7.479,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "21:44",
-          "height": 7.318,
-          "coef": 52
+          "time": "22:31",
+          "height": 7.133,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "03:27",
-          "height": 3.198
+          "time": "04:07",
+          "height": 3.396
         },
         {
           "type": "BM",
-          "time": "15:53",
-          "height": 3.104
+          "time": "16:37",
+          "height": 3.296
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "brest": {
@@ -468,30 +468,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:23",
-          "height": 6.059,
-          "coef": 54
+          "time": "09:07",
+          "height": 5.869,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:49",
-          "height": 5.715,
-          "coef": 52
+          "time": "21:38",
+          "height": 5.569,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:26",
-          "height": 2.668
+          "time": "03:09",
+          "height": 2.824
         },
         {
           "type": "BM",
-          "time": "14:56",
-          "height": 2.622
+          "time": "15:43",
+          "height": 2.763
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "concarneau": {
@@ -501,30 +501,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:06",
-          "height": 4.429,
-          "coef": 54
+          "time": "08:54",
+          "height": 4.285,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:34",
-          "height": 4.112,
-          "coef": 52
+          "time": "21:28",
+          "height": 4.01,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:05",
-          "height": 1.969
+          "time": "02:51",
+          "height": 2.072
         },
         {
           "type": "BM",
-          "time": "14:38",
-          "height": 1.922
+          "time": "15:28",
+          "height": 2.012
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "lorient": {
@@ -534,30 +534,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:08",
-          "height": 4.579,
-          "coef": 54
+          "time": "08:56",
+          "height": 4.432,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:35",
-          "height": 4.255,
-          "coef": 52
+          "time": "21:29",
+          "height": 4.148,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:09",
-          "height": 2.054
+          "time": "02:55",
+          "height": 2.155
         },
         {
           "type": "BM",
-          "time": "14:42",
-          "height": 2.01
+          "time": "15:31",
+          "height": 2.099
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "vannes": {
@@ -567,30 +567,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "10:26",
-          "height": 2.72,
-          "coef": 54
+          "time": "11:15",
+          "height": 2.665,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "22:47",
-          "height": 2.477,
-          "coef": 52
+          "time": "23:41",
+          "height": 2.439,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "04:21",
-          "height": 0.62
+          "time": "05:06",
+          "height": 0.665
         },
         {
           "type": "BM",
-          "time": "16:53",
-          "height": 0.663
+          "time": "17:41",
+          "height": 0.713
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "le-croisic": {
@@ -600,30 +600,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "07:49",
-          "height": 4.602,
-          "coef": 54
+          "time": "08:36",
+          "height": 4.443,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:19",
-          "height": 4.289,
-          "coef": 52
+          "time": "21:16",
+          "height": 4.178,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:10",
-          "height": 1.897
+          "time": "02:56",
+          "height": 2.036
         },
         {
           "type": "BM",
-          "time": "14:41",
-          "height": 1.837
+          "time": "15:30",
+          "height": 1.954
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "saint-nazaire": {
@@ -633,30 +633,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "07:56",
-          "height": 5.208,
-          "coef": 54
+          "time": "08:42",
+          "height": 5.029,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:22",
-          "height": 4.846,
-          "coef": 52
+          "time": "21:15",
+          "height": 4.708,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:20",
-          "height": 2.253
+          "time": "03:05",
+          "height": 2.357
         },
         {
           "type": "BM",
-          "time": "14:50",
-          "height": 2.19
+          "time": "15:37",
+          "height": 2.285
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "pornic": {
@@ -666,30 +666,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "07:39",
-          "height": 5.013,
-          "coef": 54
+          "time": "08:23",
+          "height": 4.842,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:05",
-          "height": 4.683,
-          "coef": 52
+          "time": "20:56",
+          "height": 4.552,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:19",
-          "height": 2.085
+          "time": "03:03",
+          "height": 2.229
         },
         {
           "type": "BM",
-          "time": "14:48",
-          "height": 2.018
+          "time": "15:36",
+          "height": 2.142
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "la-rochelle-pallice": {
@@ -699,30 +699,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:02",
-          "height": 5.387,
-          "coef": 54
+          "time": "08:57",
+          "height": 5.215,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:39",
-          "height": 5.045,
-          "coef": 52
+          "time": "21:48",
+          "height": 4.935,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:10",
-          "height": 2.505
+          "time": "02:55",
+          "height": 2.63
         },
         {
           "type": "BM",
-          "time": "14:39",
-          "height": 2.442
+          "time": "15:26",
+          "height": 2.554
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "royan": {
@@ -732,30 +732,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:29",
-          "height": 4.687,
-          "coef": 54
+          "time": "09:18",
+          "height": 4.588,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:59",
-          "height": 4.424,
-          "coef": 52
+          "time": "21:55",
+          "height": 4.364,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:22",
-          "height": 2.148
+          "time": "03:07",
+          "height": 2.271
         },
         {
           "type": "BM",
-          "time": "14:52",
-          "height": 2.107
+          "time": "15:40",
+          "height": 2.21
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "cap-ferret": {
@@ -765,30 +765,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:17",
-          "height": 2.958,
-          "coef": 54
+          "time": "09:00",
+          "height": 2.891,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:39",
-          "height": 2.712,
-          "coef": 52
+          "time": "21:27",
+          "height": 2.667,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "02:48",
-          "height": 0.927
+          "time": "03:30",
+          "height": 1.025
         },
         {
           "type": "BM",
-          "time": "15:23",
-          "height": 0.911
+          "time": "16:10",
+          "height": 1.007
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "biscarrosse": {
@@ -798,30 +798,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "07:53",
-          "height": 3.655,
-          "coef": 54
+          "time": "08:40",
+          "height": 3.515,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:20",
-          "height": 3.357,
-          "coef": 52
+          "time": "21:13",
+          "height": 3.263,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "01:37",
-          "height": 1.33
+          "time": "02:22",
+          "height": 1.463
         },
         {
           "type": "BM",
-          "time": "14:11",
-          "height": 1.321
+          "time": "15:00",
+          "height": 1.446
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "mimizan": {
@@ -831,30 +831,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "08:01",
-          "height": 4.004,
-          "coef": 54
+          "time": "08:49",
+          "height": 3.923,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:27",
-          "height": 3.739,
-          "coef": 52
+          "time": "21:19",
+          "height": 3.673,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "01:47",
-          "height": 2.092
+          "time": "02:31",
+          "height": 2.168
         },
         {
           "type": "BM",
-          "time": "14:29",
-          "height": 2.078
+          "time": "15:17",
+          "height": 2.149
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   },
   "saint-jean-de-luz": {
@@ -864,30 +864,30 @@
       "pm_list": [
         {
           "type": "PM",
-          "time": "07:50",
-          "height": 3.749,
-          "coef": 54
+          "time": "08:39",
+          "height": 3.618,
+          "coef": 49
         },
         {
           "type": "PM",
-          "time": "20:19",
-          "height": 3.437,
-          "coef": 52
+          "time": "21:13",
+          "height": 3.351,
+          "coef": 47
         }
       ],
       "bm_list": [
         {
           "type": "BM",
-          "time": "01:37",
-          "height": 1.4
+          "time": "02:24",
+          "height": 1.519
         },
         {
           "type": "BM",
-          "time": "14:12",
-          "height": 1.377
+          "time": "15:03",
+          "height": 1.493
         }
       ],
-      "coef": 54
+      "coef": 49
     }
   }
 }
